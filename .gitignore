@@ -1,0 +1,38 @@
+# macOS / Editor
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+*.swo
+*~
+
+# Secrets & local overrides (NEVER commit)
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+.zshrc.local
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+id_rsa
+id_ed25519
+id_ecdsa
+id_dsa
+
+# Local agent state & task DBs
+.beads/
+.beads.gate.lock
+.ai/
+.venv/
+venv/
+node_modules/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.log

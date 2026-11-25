@@ -1,0 +1,14 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/settings.json",
+  "colorScheme": "dark",
+  "effort": "medium",
+  "agentMode": "accept-edits",
+  "enableTerminalSandbox": true,
+  "toolPermission": "proceed-in-sandbox",
+  "useG1Credits": false,
+  "usageIndicators": ["context", "quota", "reset"],
+  "notifications": true,
+  "trustedWorkspaces": [
+    "~/projects"
+  ]
+}
