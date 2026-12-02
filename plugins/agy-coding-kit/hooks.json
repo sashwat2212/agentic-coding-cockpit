@@ -1,0 +1,53 @@
+{
+  "token-guard": {
+    "PreToolUse": [
+      {
+        "matcher": "read_file|view_file|view_file_outline|list_dir|run_command|grep_search|find_by_name",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/bin/bash ./scripts/token-guard.sh",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  },
+  "rtk-rewrite": {
+    "PreToolUse": [
+      {
+        "matcher": "run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/bin/bash ./scripts/rtk-rewrite.sh",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  },
+  "quality-gate": {
+    "PostToolUse": [
+      {
+        "matcher": "edit_file|write_file|write_to_file|replace_file_content",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/bin/bash ./scripts/quality-gate.sh",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  },
+  "stop-gate-and-notify": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "/bin/bash ./scripts/stop-gate-and-notify.sh",
+        "timeout": 25
+      }
+    ]
+  }
+}

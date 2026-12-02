@@ -1,0 +1,9 @@
+{
+  "name": "agy-coding-kit",
+  "displayName": "Antigravity Coding Kit",
+  "version": "1.0.0",
+  "description": "Zero-cost coding guardrails: token-guard, permission-safe RTK command compression, workspace-aware ruff/ast-grep/pyright/tsc quality gates, and cmux completion notifications.",
+  "author": {
+    "name": "Sashwat Sinha"
+  }
+}
