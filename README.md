@@ -81,6 +81,7 @@ Drop any optional `$0` BYOK overflow API keys in `~/.zshrc.local` (gitignored an
   - `shell/zshrc.snippet` — Terminal UX (`starship`, `zoxide`, `fzf`, `eza`, `bat`, `lazygit`, `yazi`, `worktrunk`) and `$0` agent profiles.
   - `templates/` — Starter `AGENTS.template.md`, `.worktreeinclude`, and progressive `.agents/rules/` (`python-strict.md`, `ui-react.md`, `privacy-routing.md`).
 - `docs/terminal-mastery-guide.md` — Beginner-to-power-user `cmux` / `agy` / `lg` / `wt` field manual and 7-day drill plan.
+- `docs/complete-workflow-and-token-guide.md` — Complete operational handbook: every plugin, MCP, CLI, and skill, the planning decision matrix (`/plan` vs. Superpowers vs. Compound Engineering vs. Spec-Kit), and the `$0`-extra-spend token optimization playbook.
 - `scripts/install.sh` — Idempotent installer (`--dry-run`, `--skip-packages`, `--skip-upstream`, `--link`, `--force`).
 - `tests/verify-hooks.sh` — Self-contained verification suite for hooks, bash/zsh syntax, JSON configs, OpenCode `token-guard.ts` parity, and installer idempotency.
 
